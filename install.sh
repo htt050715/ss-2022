@@ -700,7 +700,7 @@ prepare_download() {
     local version="$1" arch="$2" extract_dir
     PREPARED_BINARY=""
     extract_dir=$(mktemp -d "${TMP_DIR}/release.XXXXXX") || error "创建下载目录失败。"
-    local download_url="https://github.com/shadowsocks/shadowsocks-rust/releases/download/v${version}/shadowsocks-v${version}.${arch}.tar.xz"
+    local download_url="https://ghproxy.05160715.xyz/https://github.com/shadowsocks/shadowsocks-rust/releases/download/v${version}/shadowsocks-v${version}.${arch}.tar.xz"
     local download_path="${extract_dir}/ss-rust.tar.xz"
     local checksum_path="${extract_dir}/ss-rust.tar.xz.sha256"
 
