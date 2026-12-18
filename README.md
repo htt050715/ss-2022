@@ -7,7 +7,7 @@
 以 **root** 在 Debian、Ubuntu 或 CentOS（`x86_64`、`aarch64`、`armv7l`）的交互终端运行，需 Bash、`curl` 和 systemd。systemd 低于 229 时，新装请选择 `1024–65535` 端口：
 
 ```bash
-curl -fsSLo ss-2022.sh https://raw.githubusercontent.com/yahuisme/ss-2022/main/install.sh && bash ss-2022.sh
+curl -fsSLo ss-2022.sh https://ghproxy.05160715.xyz/https://raw.githubusercontent.com/htt050715/ss-2022/main/install.sh && bash ss-2022.sh
 ```
 
 选择 `1` 安装。默认端口 `8388`，默认算法 `2022-blake3-aes-128-gcm`，也可选 `2022-blake3-chacha20-poly1305`；密钥留空随机生成。在防火墙和云安全组放行所选 TCP/UDP 端口，再将链接导入支持所选算法的客户端。
